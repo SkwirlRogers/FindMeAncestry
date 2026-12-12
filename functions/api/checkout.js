@@ -58,7 +58,7 @@ export const onRequestPost = async ({ request, env }) => {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      product_id: productId,
+      products: [productId],
       success_url: "https://www.findmeancestry.us.mw/?checkout=success",
     }),
   });
